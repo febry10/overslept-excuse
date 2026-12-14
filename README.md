@@ -13,7 +13,8 @@ One-line entry for make.fun's **"The Funniest Excuse You Overslept With"** bount
 95 characters. A real excuse for oversleeping (it explains why the alarm never
 went off), built on one fresh twist — the device meant to wake you obeyed words
 you said in your sleep — with a concrete detail (the smart speaker) and a
-deadpan delivery. No confession, no mocking punchline, no shock value.
+deadpan delivery. No confession, no mocking punchline, no shock value. The
+speaker does not apologise; it was only trying to help.
 
 ## How it works
 
